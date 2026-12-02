@@ -1,0 +1,21 @@
+NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement is entered into on August 18, 2025 between Clearwater UAS LLC ("Clearwater") and Summit Range Technologies, Inc. ("Summit").
+
+ARTICLE 1 - PURPOSE
+The parties will exchange information about a joint radar-integration proposal.
+
+ARTICLE 2 - CONFIDENTIALITY
+The receiving party shall not disclose Confidential Information and shall use it only for the purpose in Article 1.
+
+ARTICLE 3 - TERMINATION
+Either party may terminate this Agreement immediately upon written notice if the other party undergoes a merger, conversion, or change of control. Otherwise this Agreement lasts two (2) years.
+
+ARTICLE 4 - ASSIGNMENT
+Neither party may assign this Agreement without the prior written consent of the other party.
+
+ARTICLE 5 - NOTICES
+Notices shall be delivered by hand or by certified mail to the addresses below.
+
+ARTICLE 6 - GOVERNING LAW
+This Agreement is governed by the laws of Arizona.

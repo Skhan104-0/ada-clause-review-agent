@@ -1,0 +1,30 @@
+{
+  "name": "Merger / restructuring NDA review playbook",
+  "purpose": "Rules for what counts as each clause type and when to FLAG it when one party is merging, converting entity type (e.g. LLC to corporation), or being acquired.",
+  "entries": [
+    {"id": "A1", "clause_type": "assignment", "title": "Assignment needs consent or is prohibited -> FLAG",
+     "keywords": ["consent", "prohibited", "may not assign", "void"],
+     "text": "An assignment clause limits transferring the agreement. FLAG it if assignment requires the other party's consent or is prohibited, because a merger or conversion may count as an assignment."},
+    {"id": "A2", "clause_type": "assignment", "title": "Free assignment to successors -> do NOT flag",
+     "keywords": ["successor", "affiliate", "without consent", "freely"],
+     "text": "Do NOT flag if the clause lets a party assign without consent to a successor by merger, acquisition, conversion or sale of assets (even if other assignments need consent). If no assignment clause exists, record found=false, flag=false. A line that only says the agreement binds 'successors and permitted assigns' is not an assignment restriction by itself."},
+    {"id": "C1", "clause_type": "change_of_control", "title": "Change of control language -> FLAG when it triggers something",
+     "keywords": ["merger", "conversion", "change of control", "deemed", "acquisition"],
+     "text": "Change-of-control language mentions merger, consolidation, conversion, acquisition or change of control of a party. FLAG it if such an event is deemed an assignment, needs consent or notice, or lets the other party terminate."},
+    {"id": "C2", "clause_type": "change_of_control", "title": "Merger expressly allowed or not an assignment -> do NOT flag",
+     "keywords": ["not an assignment", "permitted", "without consent", "successor"],
+     "text": "Do NOT flag if the language says a merger or change of control is permitted, is not an assignment, or needs no consent. Record the section where the language appears (it is often inside the assignment or termination section). If no merger/change-of-control language exists anywhere, record found=false, flag=false."},
+    {"id": "N1", "clause_type": "notice", "title": "Physical delivery required -> FLAG",
+     "keywords": ["certified mail", "courier", "hand delivery", "personal delivery", "registered mail"],
+     "text": "FLAG a notice clause that requires physical delivery (certified or registered mail, courier, personal or hand delivery), or says email alone is not effective, because restructuring notices must then be sent that way."},
+    {"id": "N2", "clause_type": "notice", "title": "Email notice allowed -> do NOT flag",
+     "keywords": ["email", "electronic", "effective upon"],
+     "text": "Do NOT flag a notice clause that allows notice by email or any written means. If there is no notice clause, record found=false, flag=false."},
+    {"id": "T1", "clause_type": "termination", "title": "Termination triggered by merger/assignment -> FLAG",
+     "keywords": ["terminate upon", "change of control", "automatically terminate", "immediately"],
+     "text": "FLAG a termination clause if the agreement ends, or a party may terminate it, because of a merger, change of control, assignment or acquisition."},
+    {"id": "T2", "clause_type": "termination", "title": "Ordinary term / convenience termination -> do NOT flag",
+     "keywords": ["term", "years", "days notice", "convenience", "survive", "expires", "remains in force"],
+     "text": "Do NOT flag ordinary termination: a fixed term, termination for convenience on notice, or survival of confidentiality. A fixed term or expiration date (e.g. 'remains in force for one year') COUNTS as termination language: record it as found=true with that section, even if the word 'terminate' never appears. If there is none, record found=false, flag=false."}
+  ]
+}

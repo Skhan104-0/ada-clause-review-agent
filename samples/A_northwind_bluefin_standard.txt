@@ -1,0 +1,44 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement (the "Agreement") is entered into as of March 4, 2024 (the "Effective Date") by and between Northwind Robotics LLC, a Delaware limited liability company ("Northwind"), and Bluefin Sensor Systems, Inc., a Virginia corporation ("Bluefin"). Northwind and Bluefin are each referred to as a "Party" and together as the "Parties."
+
+1. Purpose
+The Parties wish to evaluate a potential collaboration on autonomous sensing hardware (the "Purpose"). In connection with the Purpose, each Party may disclose Confidential Information to the other.
+
+2. Definition of Confidential Information
+"Confidential Information" means any non-public technical, business, or financial information disclosed by one Party (the "Disclosing Party") to the other Party (the "Receiving Party"), whether orally, in writing, or by inspection, that is marked as confidential or that a reasonable person would understand to be confidential.
+
+3. Obligations of the Receiving Party
+The Receiving Party shall (a) use Confidential Information solely for the Purpose; (b) not disclose Confidential Information to any third party except its employees and contractors who need to know it for the Purpose and are bound by written obligations at least as protective as this Agreement; and (c) protect Confidential Information with at least the same degree of care it uses for its own confidential information, but no less than reasonable care.
+
+4. Exclusions
+The obligations in Section 3 do not apply to information that (a) is or becomes publicly available through no fault of the Receiving Party; (b) was known to the Receiving Party before disclosure; (c) is independently developed without use of Confidential Information; or (d) is rightfully received from a third party without a duty of confidentiality.
+
+5. Term and Termination
+This Agreement shall remain in effect for two (2) years from the Effective Date. Either Party may terminate this Agreement at any time upon thirty (30) days' prior written notice to the other Party. The obligations of confidentiality shall survive termination for a period of three (3) years.
+
+6. Return of Materials
+Upon termination or upon written request, the Receiving Party shall promptly return or destroy all Confidential Information and certify such destruction in writing.
+
+7. Assignment
+Neither Party may assign or transfer this Agreement, or any rights or obligations hereunder, without the prior written consent of the other Party, which consent shall not be unreasonably withheld. For purposes of this Section, any merger, consolidation, conversion, or change of control of a Party shall be deemed an assignment. Any attempted assignment in violation of this Section shall be null and void.
+
+8. Notices
+All notices under this Agreement shall be in writing and shall be delivered by certified mail, return receipt requested, or by nationally recognized overnight courier to the addresses set forth below the signatures, or to such other address as a Party may designate by notice. Notices sent by email shall be effective only if confirmed by one of the foregoing methods.
+
+9. No License
+Nothing in this Agreement grants either Party any right or license under any patent, copyright, trade secret, or other intellectual property right of the other Party.
+
+10. Governing Law
+This Agreement shall be governed by the laws of the Commonwealth of Virginia, without regard to its conflict of laws principles.
+
+11. Entire Agreement
+This Agreement constitutes the entire agreement between the Parties regarding its subject matter and supersedes all prior discussions. It may be amended only by a writing signed by both Parties.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+Northwind Robotics LLC                     Bluefin Sensor Systems, Inc.
+By: ______________________                 By: ______________________
+Name: Dana Whitfield                       Name: Marcus Oyelaran
+Title: Managing Member                     Title: VP, Contracts
+Address: 410 Harbor Way, Norfolk, VA 23510 Address: 88 Ridgeline Dr, Reston, VA 20190
